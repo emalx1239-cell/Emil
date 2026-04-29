@@ -1,0 +1,44 @@
+.Caja{
+    display: flex;
+    flex-direction: column;
+   
+    padding: 20px;
+    margin-bottom: 10px;
+    background-color: rgb(182, 140, 221);
+    justify-content: center;
+    text-decoration: none;
+    align-items: center;
+   
+}
+.imagen{
+   display: flex;
+ 
+  align-items: center;
+}
+
+.Caja button{
+    background-color: rgb(67, 67, 172);
+     text-decoration: none;
+     margin-bottom: 10px;
+     border-radius: 80px;
+}
+
+.Caja:hover{
+    background-color: rgb(161, 161, 236);
+}
+
+.Caja h3{
+    color: #1f0947;
+    
+}
+.Caja02{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.p, a{
+    color: black;
+    text-decoration: none;
+}
+

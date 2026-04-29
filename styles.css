@@ -1,0 +1,17 @@
+.caja{
+color: red ;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 50px;
+font-weight: bold;
+text-align: center;
+background-color: cadetblue;
+}
+
+.caja1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    background-color: beige;
+  
+}
